@@ -27,6 +27,7 @@ in
         self.homeModules.nmApplet
         self.homeModules.whisper
         self.homeModules.mako
+        self.homeModules.hyprland
       ];
 
       xdg.mimeApps = {

@@ -6,6 +6,7 @@
       imports = [
         # System programs & services
         self.nixosModules.niri
+        self.nixosModules.hyprland
         self.nixosModules.sddm
         self.nixosModules.audio
         self.nixosModules.bluetooth

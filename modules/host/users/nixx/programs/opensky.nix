@@ -37,7 +37,7 @@
             install -Dm644 "${appimageContents}/opensky.desktop" \
               "$out/share/applications/${pname}.desktop"
             substituteInPlace "$out/share/applications/${pname}.desktop" \
-              --replace-fail 'Exec=AppRun' "Exec=${pname}" || true
+              --replace-fail 'Exec=AppRun --no-sandbox' "Exec=${pname} --no-sandbox --password-store=gnome-libsecret" || true
           fi
           if [ -d "${appimageContents}/usr/share/icons" ]; then
             cp -r "${appimageContents}/usr/share/icons" "$out/share/"
