@@ -239,6 +239,26 @@
         "type": "github"
       }
     },
+    "niri-computer-use": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798486802,
+        "narHash": "sha256-ZypxE22crmyt/5MRP+Z+AxN48Ed7NMbMMnqqPLy1ofA=",
+        "owner": "ayagmar",
+        "repo": "niri-computer-use",
+        "rev": "75c58a97c491af67273abcd1b2a54badf4eba222",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ayagmar",
+        "repo": "niri-computer-use",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1798585937,
@@ -317,6 +337,7 @@
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",
         "import-tree": "import-tree",
+        "niri-computer-use": "niri-computer-use",
         "nixpkgs": "nixpkgs",
         "stylix": "stylix",
         "wrapper-modules": "wrapper-modules"
