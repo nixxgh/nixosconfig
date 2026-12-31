@@ -26,6 +26,7 @@ in
         self.homeModules.fuzzel
         self.homeModules.nmApplet
         self.homeModules.whisper
+        self.homeModules.mako
       ];
 
       xdg.mimeApps = {
