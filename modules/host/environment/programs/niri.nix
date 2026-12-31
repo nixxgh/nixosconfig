@@ -339,6 +339,24 @@
             "Ctrl+Print".screenshot-screen = _: { };
             "Alt+Print".screenshot-window = _: { };
 
+            # Voice Dictation (Whisper)
+            "Mod+Shift+D" = _: {
+              props.repeat = false;
+              props.hotkey-overlay-title = "Toggle Voice Dictation (whisper.cpp)";
+              content.spawn = lib.getExe self'.packages.whisper-dictate;
+            };
+
+            # Computer-use MCP safety stop key (cancels running action & revokes lease)
+            "Mod+Shift+Escape" = _: {
+              props.allow-inhibiting = false;
+              props.allow-when-locked = true;
+              props.hotkey-overlay-title = "Stop AI Agent (niri-computer-use)";
+              content.spawn = [
+                (lib.getExe inputs.niri-computer-use.packages.${pkgs.stdenv.hostPlatform.system}.niri-computer-use)
+                "stop"
+              ];
+            };
+
             # Shortcuts Inhibitor Toggle
             "Mod+Escape" = _: {
               props.allow-inhibiting = false;

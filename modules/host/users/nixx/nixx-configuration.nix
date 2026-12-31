@@ -25,6 +25,7 @@ in
         self.homeModules.wlsunset
         self.homeModules.fuzzel
         self.homeModules.nmApplet
+        self.homeModules.whisper
       ];
 
       xdg.mimeApps = {

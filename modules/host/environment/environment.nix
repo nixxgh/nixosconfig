@@ -74,6 +74,9 @@
         variant = "";
       };
 
+      # Accessibility bus for AT-SPI2 UI inspection (computer-use MCP)
+      services.gnome.at-spi2-core.enable = true;
+
       # Default Shell Support
       programs.zsh.enable = true;
 

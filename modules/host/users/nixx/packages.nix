@@ -30,8 +30,11 @@
         grim
         slurp
         satty
+        wtype
+        at-spi2-core
         wl-clipboard
         libnotify
+        inputs.niri-computer-use.packages.${pkgs.stdenv.hostPlatform.system}.niri-computer-use
         pavucontrol
         mpvpaper
         google-chrome
