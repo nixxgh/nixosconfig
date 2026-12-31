@@ -67,6 +67,14 @@
           };
 
           extraConfig = ''
+            output "HDMI-A-1" {
+              position x=0 y=0
+            }
+
+            output "eDP-1" {
+              position x=277 y=1080
+            }
+
             layer-rule {
               match namespace="^mpvpaper$"
               place-within-backdrop true
