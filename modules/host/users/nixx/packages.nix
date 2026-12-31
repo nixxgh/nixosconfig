@@ -31,10 +31,12 @@
         slurp
         satty
         wtype
+        wlrctl
         at-spi2-core
         wl-clipboard
         libnotify
         inputs.niri-computer-use.packages.${pkgs.stdenv.hostPlatform.system}.niri-computer-use
+        self.packages.${pkgs.stdenv.hostPlatform.system}.opensky
         pavucontrol
         mpvpaper
         google-chrome
